@@ -1,0 +1,7 @@
+nginx -t
+
+sudo dnf install -y certbot python3-certbot-nginx
+
+sudo certbot --nginx -d vishal-web.online -d www.vishal-web.online
+
+  
